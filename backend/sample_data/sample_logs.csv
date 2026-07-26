@@ -1,0 +1,29 @@
+timestamp,source_ip,user,event_type,status,message
+2026-07-20T09:01:12,192.168.1.10,alice,login,success,User alice logged in
+2026-07-20T09:02:45,203.0.113.55,admin,login,failed,Failed login attempt for admin
+2026-07-20T09:02:50,203.0.113.55,admin,login,failed,Failed login attempt for admin
+2026-07-20T09:02:55,203.0.113.55,admin,login,failed,Failed login attempt for admin
+2026-07-20T09:03:01,203.0.113.55,admin,login,failed,Failed login attempt for admin
+2026-07-20T09:03:07,203.0.113.55,admin,login,failed,Failed login attempt for admin
+2026-07-20T09:03:12,203.0.113.55,admin,login,failed,Failed login attempt for admin
+2026-07-20T02:14:33,198.51.100.23,bob,login,success,User bob logged in
+2026-07-20T10:15:00,192.168.1.22,carol,file_access,success,carol downloaded report.pdf
+2026-07-20T10:16:20,203.0.113.99,unknown,network_scan,denied,Possible nmap port scan detected
+2026-07-20T10:20:00,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:05,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:10,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:15,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:20,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:25,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:30,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:35,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:40,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:45,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:50,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:20:55,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:21:00,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:21:05,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T10:21:10,203.0.113.99,unknown,network_scan,denied,Repeated connection attempts across ports
+2026-07-20T11:00:00,192.168.1.10,alice,file_access,success,alice viewed dashboard
+2026-07-20T11:05:00,192.168.1.44,dave,privilege_change,success,dave attempted privilege escalation to root
+2026-07-20T11:10:00,192.168.1.12,eve,login,success,User eve logged in
